@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 Oai Tran
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Note: This repository wraps and reproduces work by Aiyappa, Flammini, & Ahn
+(2024), "Emergence of simple and complex contagion dynamics from weighted
+belief networks," Science Advances 10(15) eadh4439. The upstream code under
+`beliefnet_v4/upstream/` is preserved verbatim and remains under its own
+upstream license (see `beliefnet_v4/LICENSE` and `beliefnet_v4/upstream/`).
+This top-level MIT license covers the original work in this repository: the
+re-implementations (`beliefnet_repro/`, `beliefnet_v2/`, `beliefnet_v3/`),
+the phase-diagram extension (`beliefnet_v5_extension/`), the figures, and
+the documentation.

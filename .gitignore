@@ -1,0 +1,58 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local Claude Code state
+.claude/
+
+# Heavy regenerable outputs (per-step run logs)
+**/logs/
+
+# Large local archives
+*.tar.gz
+*.zip
+
+# Project-internal archive (kept locally, not shared)
+old/
+
+# Copyrighted source material — never commit
+**/aiyappa2024emergence.pdf
+**/sciadv.adh4439_sm.pdf
